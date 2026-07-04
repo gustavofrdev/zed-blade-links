@@ -1,0 +1,11 @@
+id = "blade-links"
+name = "Blade Links"
+version = "0.1.0"
+schema_version = 1
+authors = ["Gustavo Ferreira <gustavo.ferreira@outserv.com.br>"]
+description = "Go-to-definition for inline JS handlers and clickable asset() links in Laravel Blade views"
+repository = "https://github.com/gustavofrdev/zed-blade-links"
+
+[language_servers.blade-links]
+name = "Blade Links"
+languages = ["Blade"]
